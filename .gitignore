@@ -1,0 +1,54 @@
+node_modules
+dist
+out
+.DS_Store
+.eslintcache
+*.log*
+.vscode
+dist_electron
+package-lock.json
+# --- ECOSISTEMA NODE / FRONTEND ---
+node_modules/
+dist/
+dist_electron/
+out/
+.env
+.eslintcache
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# --- ECOSISTEMA PYTHON ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.pytest_cache/
+# Si usas logs de flask o moviepy
+*.log
+
+# --- PYINSTALLER (Archivos temporales de compilación) ---
+build/
+# Ojo: No ignores la carpeta 'dist' completa si ahí guardas algo importante,
+# pero el 'dist' de PyInstaller suele ser basura después de mover el .exe
+dist/
+*.spec
+
+# --- RECURSOS BINARIOS (MUY IMPORTANTE) ---
+# Ignoramos el ejecutable dentro de resources para que no pese en el repo
+# El .exe debe generarse localmente, no subirse a Git
+resources/backend/*.exe
+resources/backend/*.bin
+
+# --- SISTEMA OPERATIVO ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- IDEs ---
+.vscode/
+.idea/
+*.swp
+*.swo
